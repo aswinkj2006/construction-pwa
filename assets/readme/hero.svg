@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>SiteSphere — Role-Based Construction Management PWA</title>
+  <defs>
+    <pattern id="bp" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="1" />
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C111D" />
+      <stop offset="100%" stop-color="#182032" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect width="1200" height="420" rx="24" fill="url(#bp)" opacity="0.6" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#334155" stroke-width="2" />
+
+  <!-- Left: Identity & Value -->
+  <g transform="translate(64, 66)">
+    <rect x="0" y="0" width="290" height="36" rx="10" fill="#2A1D0D" stroke="#F59E0B" stroke-width="1.5" />
+    <text x="145" y="24" text-anchor="middle" fill="#FCD34D" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">CONSTRUCTION OPS PWA</text>
+
+    <text x="0" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="56" font-weight="800" letter-spacing="-1.5">SiteSphere</text>
+
+    <text x="0" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">Role-based construction site operations: DPRs,</text>
+    <text x="0" y="194" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">material requests, PO approvals, labor, and finance.</text>
+
+    <g transform="translate(0, 236)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">
+      <rect x="0" y="0" width="152" height="38" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="76" y="25" text-anchor="middle" fill="#FCD34D">React 19 + TS</text>
+
+      <rect x="166" y="0" width="136" height="38" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="234" y="25" text-anchor="middle" fill="#7DD3FC">Firebase</text>
+
+      <rect x="316" y="0" width="144" height="38" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.5" />
+      <text x="388" y="25" text-anchor="middle" fill="#6EE7B7">6 RBAC Roles</text>
+    </g>
+  </g>
+
+  <!-- Right: RBAC Approval Workflow Card -->
+  <g transform="translate(656, 48)">
+    <rect x="0" y="0" width="480" height="324" rx="18" fill="#0F172A" stroke="#334155" stroke-width="2" />
+    <text x="28" y="40" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">FIELD-TO-FINANCE WORKFLOW</text>
+    <line x1="0" y1="60" x2="480" y2="60" stroke="#334155" stroke-width="1.5" />
+
+    <g transform="translate(28, 84)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">
+      <rect x="0" y="0" width="424" height="46" rx="10" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="18" y="29" fill="#FCD34D" font-weight="700">Site Engineer</text>
+      <text x="168" y="29" fill="#CBD5E1">DPR, Labor, PO &amp; Bills</text>
+
+      <rect x="0" y="62" width="424" height="46" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="18" y="91" fill="#7DD3FC" font-weight="700">Overseer</text>
+      <text x="168" y="91" fill="#CBD5E1">Verify &amp; Forward POs</text>
+
+      <rect x="0" y="124" width="424" height="46" rx="10" fill="#1E293B" stroke="#10B981" stroke-width="1.5" />
+      <text x="18" y="153" fill="#6EE7B7" font-weight="700">Finance / CEO</text>
+      <text x="168" y="153" fill="#CBD5E1">Approve &amp; Audit Ledger</text>
+    </g>
+
+    <line x1="0" y1="270" x2="480" y2="270" stroke="#334155" stroke-width="1.5" />
+    <text x="28" y="302" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">Zustand · Vite PWA · ProtectedRoute RBAC</text>
+  </g>
+</svg>
